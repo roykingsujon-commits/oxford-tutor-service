@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শিখন — আপনার সন্তানের নির্ভরযোগ্য টিউশন</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+:root{--navy:#142b4a;--blue:#2463eb;--mint:#dff7ee;--ink:#1d2939;--muted:#667085;--paper:#f7f9fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Hind Siliguri',sans-serif;color:var(--ink);background:white;line-height:1.7}
+a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #edf0f5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:26px;font-weight:700;color:var(--navy)}.logo span{color:var(--blue)}
+nav{display:flex;gap:28px;color:#475467;font-weight:500}nav a:hover{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:white;padding:12px 22px;border-radius:12px;font-weight:600;border:0;cursor:pointer;font:inherit}.btn:hover{background:#174bc4}
+.hero{background:linear-gradient(115deg,#f1f6ff 0%,#f4fbf8 100%);padding:78px 0 70px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{display:inline-block;background:#e4edff;color:#2454b8;padding:5px 14px;border-radius:30px;font-weight:600;font-size:14px}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.22;color:var(--navy);margin:18px 0}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{font-size:18px;color:var(--muted);max-width:570px;margin-bottom:28px}.hero-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.btn-light{background:white;color:var(--navy);border:1px solid #dbe3ef}.visual{background:white;border-radius:28px;padding:24px;box-shadow:0 22px 60px #203b6615;transform:rotate(1deg)}.visual-top{background:var(--navy);color:white;padding:26px;border-radius:20px}.visual-top small{color:#c6d5f2}.visual-top h2{font-size:27px;margin:7px 0}.visual-bottom{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.mini{background:var(--paper);padding:16px;border-radius:15px}.mini strong{display:block;color:var(--blue);font-size:23px}.mini span{font-size:13px;color:var(--muted)}
+.stats{padding:24px 0;border-bottom:1px solid #edf0f5}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.stats strong{font-size:24px;color:var(--navy);display:block}.stats span{color:var(--muted);font-size:14px}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:34px;color:var(--navy);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:25px;border:1px solid #e8edf4;border-radius:20px;background:white;box-shadow:0 8px 24px #172b4d08}.icon{width:48px;height:48px;display:grid;place-items:center;background:#eaf0ff;border-radius:14px;font-size:23px}.card h3{color:var(--navy);font-size:21px;margin:15px 0 5px}.card p{color:var(--muted);margin:0}.soft{background:var(--paper)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{text-align:center;padding:24px}.number{width:48px;height:48px;border-radius:50%;background:var(--blue);color:white;display:grid;place-items:center;margin:0 auto 14px;font-weight:700;font-size:20px}.step h3{color:var(--navy);margin:0 0 5px}.step p{color:var(--muted);margin:0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:start}.contact-copy h2{font-size:34px;color:var(--navy);line-height:1.3}.contact-copy p{color:var(--muted)}.contact-item{margin:16px 0;color:#344054}.form{background:white;border:1px solid #e7edf5;padding:28px;border-radius:22px;box-shadow:0 12px 35px #172b4d0a}.form label{display:block;font-weight:600;margin:12px 0 5px}.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid #d0d5dd;border-radius:10px;font:inherit;background:white}.form textarea{min-height:95px;resize:vertical}.form button{width:100%;margin-top:18px}.notice{font-size:13px;color:var(--muted);margin-top:10px}
+footer{background:var(--navy);color:#d5deeb;padding:28px 0;text-align:center}footer strong{color:white}
+@media(max-width:800px){nav{display:none}.hero{padding:54px 0}.hero-grid,.contact-grid{grid-template-columns:1fr}.visual{max-width:500px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.stats-grid{gap:10px}.stats strong{font-size:20px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero h1{font-size:38px}.section-head h2,.contact-copy h2{font-size:29px}.stats span{font-size:12px}.nav{height:66px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">শিখন<span>।</span></a><nav><a href="#home">হোম</a><a href="#courses">আমাদের সেবা</a><a href="#process">যেভাবে কাজ করি</a><a href="#contact">যোগাযোগ</a></nav><a class="btn" href="#contact">টিউশন খুঁজুন</a></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow">শেখার যত্ন, সাফল্যের পথে</span><h1>সঠিক গাইডলাইনেই<br><em>উজ্জ্বল ভবিষ্যৎ</em></h1><p>আপনার সন্তানের পড়াশোনার জন্য খুঁজে নিন উপযুক্ত গৃহশিক্ষক। অভিজ্ঞ শিক্ষক, পরিকল্পিত পাঠদান এবং নিয়মিত অগ্রগতি পর্যবেক্ষণ—সব এক জায়গায়।</p><div class="hero-actions"><a class="btn" href="#contact">শিক্ষক খুঁজতে যোগাযোগ করুন</a><a class="btn btn-light" href="#courses">বিস্তারিত জানুন</a></div></div><div class="visual"><div class="visual-top"><small>আজকের লক্ষ্য</small><h2>প্রতিদিন একটু একটু করে এগিয়ে যাই</h2><span>নিয়মিত অনুশীলন • আত্মবিশ্বাস • ভালো ফলাফল</span></div><div class="visual-bottom"><div class="mini"><strong>১:১</strong><span>ব্যক্তিগত যত্ন</span></div><div class="mini"><strong>নিয়মিত</strong><span>পড়ার অগ্রগতি</span></div></div></div></div></section>
+<div class="stats"><div class="wrap stats-grid"><div><strong>ব্যক্তিকেন্দ্রিক</strong><span>শিক্ষার্থীর প্রয়োজন অনুযায়ী পাঠদান</span></div><div><strong>পরিকল্পিত</strong><span>লক্ষ্যভিত্তিক পড়াশোনা</span></div><div><strong>সহযোগিতামূলক</strong><span>অভিভাবকের সঙ্গে যোগাযোগ</span></div></div></div>
+<section id="courses"><div class="wrap"><div class="section-head"><h2>আমাদের সেবাসমূহ</h2><p>শিক্ষার্থীর শ্রেণি, বিষয় ও শেখার ধরন অনুযায়ী টিউশন ব্যবস্থা।</p></div><div class="cards">
+<div class="card"><div class="icon">📚</div><h3>স্কুল পর্যায়ের টিউশন</h3><p>ষষ্ঠ থেকে দশম শ্রেণির শিক্ষার্থীদের জন্য বিষয়ভিত্তিক পাঠদান ও পরীক্ষার প্রস্তুতি।</p></div>
+<div class="card"><div class="icon">✍️</div><h3>ইংরেজি শেখা</h3><p>ব্যাকরণ, শব্দভান্ডার, লেখা, পড়া ও দৈনন্দিন ইংরেজি চর্চায় সহায়তা।</p></div>
+<div class="card"><div class="icon">📈</div><h3>পরীক্ষার প্রস্তুতি</h3><p>পাঠ পুনরালোচনা, অনুশীলন, মডেল টেস্ট এবং দুর্বল অধ্যায়ে বাড়তি মনোযোগ।</p></div>
+</div></div></section>
+<section class="soft" id="process"><div class="wrap"><div class="section-head"><h2>যেভাবে শুরু করবেন</h2><p>সহজ তিনটি ধাপে আপনার সন্তানের জন্য টিউশন খুঁজে নিন।</p></div><div class="steps">
+<div class="step"><div class="number">১</div><h3>তথ্য জানান</h3><p>শ্রেণি, বিষয়, এলাকা ও আপনার প্রয়োজন আমাদের জানান।</p></div>
+<div class="step"><div class="number">২</div><h3>আলোচনা করুন</h3><p>উপযুক্ত শিক্ষক ও পড়ানোর সময় নিয়ে বিস্তারিত আলোচনা করুন।</p></div>
+<div class="step"><div class="number">৩</div><h3>পড়াশোনা শুরু</h3><p>সম্মত পরিকল্পনা অনুযায়ী পাঠদান শুরু করুন এবং অগ্রগতি দেখুন।</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap contact-grid"><div class="contact-copy"><span class="eyebrow">যোগাযোগ করুন</span><h2>আপনার সন্তানের পড়াশোনার পরবর্তী ধাপ শুরু হোক আজই</h2><p>টিউশন সম্পর্কে জানতে বা শিক্ষকতার জন্য যোগাযোগ করতে নিচের ফর্মটি পূরণ করুন।</p><div class="contact-item">📞 ফোন: 01XXXXXXXXX</div><div class="contact-item">📍 এলাকা: আপনার এলাকার নাম</div><div class="contact-item">✉️ ইমেইল: example@email.com</div></div>
+<form class="form" id="tuitionForm"><h3 style="margin:0;color:#142b4a">তথ্য পাঠান</h3><label for="name">আপনার নাম</label><input id="name" name="name" placeholder="নাম লিখুন" required><label for="phone">মোবাইল নম্বর</label><input id="phone" name="phone" type="tel" placeholder="01XXXXXXXXX" required><label for="class">শ্রেণি</label><select id="class" name="class" required><option value="">শ্রেণি নির্বাচন করুন</option><option>প্রাথমিক</option><option>ষষ্ঠ</option><option>সপ্তম</option><option>অষ্টম</option><option>নবম</option><option>দশম</option><option>অন্যান্য</option></select><label for="subject">যে বিষয়ে টিউশন প্রয়োজন</label><input id="subject" name="subject" placeholder="যেমন: ইংরেজি, গণিত"><label for="message">অতিরিক্ত তথ্য</label><textarea id="message" name="message" placeholder="এলাকা, সময় বা প্রয়োজনীয় তথ্য লিখুন"></textarea><button class="btn" type="submit">হোয়াটসঅ্যাপে তথ্য পাঠান</button><p class="notice">ফর্মটি পাঠালে আপনার তথ্য WhatsApp বার্তায় প্রস্তুত হবে। পাঠানোর আগে নম্বরটি বসিয়ে নিন।</p></form>
+</div></section>
+</main><footer><div class="wrap">© ২০২৬ <strong>শিখন</strong> — যত্নে শেখা, আত্মবিশ্বাসে এগিয়ে যাওয়া।</div></footer>
+<script>
+document.getElementById('tuitionForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const d=new FormData(this);
+ const msg=`টিউশন সম্পর্কে যোগাযোগ:%0Aনাম: ${encodeURIComponent(d.get('name'))}%0Aমোবাইল: ${encodeURIComponent(d.get('phone'))}%0Aশ্রেণি: ${encodeURIComponent(d.get('class'))}%0Aবিষয়: ${encodeURIComponent(d.get('subject'))}%0Aঅতিরিক্ত তথ্য: ${encodeURIComponent(d.get('message'))}`;
+ const whatsappNumber='8801XXXXXXXXX';
+ if(whatsappNumber.includes('X')){alert('প্রথমে HTML ফাইলে whatsappNumber-এর জায়গায় আপনার WhatsApp নম্বর বসান।');return;}
+ window.open(`https://wa.me/${whatsappNumber}?text=${msg}`,'_blank');
+});
+</script>
+</body></html>
